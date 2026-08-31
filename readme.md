@@ -1,3 +1,5 @@
+
+
 <p align="center"><img src="https://laravel.com/assets/img/components/logo-laravel.svg"></p>
 
 <p align="center">
@@ -21,7 +23,7 @@ Laravel 5.8 Boilerplate by Florian B.
     * Laravel N+1 Query Detector (With the `beyondcode/laravel-query-detector` library)
 * French translations (Based on the `caouecs/laravel-lang` library)
 * Timezone set on `Europe/Paris`
-* Configuration `defaultStringLength` set to `191` (for possible compatibility issues)
+* Schema `defaultStringLength` set to `191` (for possible compatibility issues)
 * Remove default routes for `api`, `channels`, and `console`
 * Add the `.idea` folder to the `.gitignore` file
 
